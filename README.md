@@ -31,12 +31,12 @@ Comprehensive Excel-based property rental management system with professional da
 ## 📸 System Screenshots
 
 ### Professional Rental Income Dashboard
-<img width="1251" height="582" alt="1" src="./screenshots/Fig1_Professional_rental_income_dashboard_s.png" />
+<img width="1251" height="582" alt="1" src="https://github.com/user-attachments/assets/cfa409f1-9da1-4253-a35d-8a43418b00dc" />
 
 *Professional dashboard with Total Revenue (₹40,32,250), Monthly Revenue trend chart, Yearly comparison, Flat Revenue breakdown with pie chart, and Status filters (Active/Over).*
 
 ### Tenant Monthly Payment Chart
-<img width="1240" height="717" alt="2" src="./screenshots/Fig2_Tenant_payment_tracking_ledger_display.png" />
+<img width="1240" height="717" alt="2" src="https://github.com/user-attachments/assets/2aa7e10b-ffb6-4ce9-b3d0-f6436ad35154" />
 
 *Detailed tenant payment tracking showing tenant names, payment dates, flat numbers (G-2404, G-2503, G-2501, G-2504), monthly amounts, and total calculations.*
 
@@ -309,9 +309,5 @@ MIT License - Free to use and modify
 ---
 
 **🏠 Track Rent Income - Manage Tenants - Monitor Properties - Analyze Revenue**
-
-<img width="1251" height="582" alt="Fig1_Professional_rental_income_dashboard_s" src="https://github.com/user-attachments/assets/cfa409f1-9da1-4253-a35d-8a43418b00dc" />
-<img width="1240" height="717" alt="Fig2_Tenant_payment_tracking_ledger_display" src="https://github.com/user-attachments/assets/2aa7e10b-ffb6-4ce9-b3d0-f6436ad35154" />
-
 
 **⭐ If this helps manage your rental properties, please star this repository!**
